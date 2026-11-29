@@ -183,3 +183,17 @@ a:hover { text-decoration: underline; }
   border-color: #287da8;
   text-decoration: none;
 }
+
+/* Reviewer / professional service list */
+.service-title { margin-top: 8px; }
+.service-list { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--line); margin-left: 8px; }
+.service-list li { position: relative; padding: 0 0 16px 28px; }
+.service-list li:last-child { padding-bottom: 0; }
+.service-list li::before { content: ""; position: absolute; left: -8px; top: 9px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); border: 2px solid var(--page); box-shadow: 0 0 0 1px var(--line); }
+.service-list strong { color: var(--heading); font-weight: 600; }
+
+/* Five nav links: tighten spacing on small screens */
+@media (max-width: 520px) {
+  .nav-links { gap: 6px; }
+  .nav-link { font-size: .84rem; }
+}
